@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Ricardo</h1>
-<h3 align="center">Platform & DevOps Engineer | Cloud Infrastructure | Automation Enthusiast</h3>
+<h3 align="center">Customer Success Engineer | Terraform · Vault · IaC</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ricardo-holtkamp" target="_blank">
@@ -14,7 +14,9 @@
 
 ## 🚀 About Me
 
-I'm a **Platform Engineer** with strong expertise in **DevOps**, **Cloud Infrastructure**, and **Automation**. Currently working at **Vodafone Intelligent Solutions (VOIS)** where I design, automate, and maintain scalable infrastructure on **GCP** ☁️ using tools like **Terraform**, **Cloud Build**, and **Cloud Functions**.
+I'm a **Customer Success Engineer** at **HashiCorp** (an IBM company), focused on **Terraform**, **Vault**, and **Infrastructure as Code**. I help platform and infrastructure teams adopt these tools in production.
+
+Before that, I worked as a **Platform Engineer** on **GCP** and as a **DevOps Engineer** on **AWS**.
 
 I’m passionate about:
 - 🚀 Infrastructure automation & CI/CD
@@ -37,9 +39,10 @@ I’m passionate about:
 ### ☁️ Cloud & DevOps
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="40" alt="GCP" />
-  <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" alt="AWS" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="40" alt="Azure" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="40" alt="Terraform" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vault/vault-original.svg" width="40" alt="Vault" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" width="40" alt="Jenkins" />
 </p>
@@ -70,9 +73,16 @@ I’m passionate about:
 ## 🔭 Current Projects
 
 <details>
+<summary>🧰 HCP Terraform organization backup and restore</summary>
+<br>
+Unofficial Python tool to back up and restore an HCP Terraform organization: projects, workspaces, variables, permissions, and state versions. Community project, not a HashiCorp product.<br>
+<a href="https://github.com/holtkampricardo/hcp-terraform-org-backup-restore">github.com/holtkampricardo/hcp-terraform-org-backup-restore</a>
+</details>
+
+<details>
 <summary>🤖 DevOps Assistant</summary>
 <br>
-Building an assistant that analyzes infrastructure tickets and generates Terraform pull requests based on past code & patterns. 
+Building an assistant that analyzes infrastructure tickets and generates Terraform pull requests based on past code & patterns.
 </details>
 
 <details>
@@ -91,22 +101,23 @@ Mini-projects around Kubernetes, GitHub Actions, backend APIs, cloud automation 
 
 ## 📜 Certifications
 
-- ✅ Google Cloud Certified – Professional Cloud Architect  
-- 🎯 In progress:  
-  - GCP Professional Machine Learning Engineer
+- ✅ Google Cloud Certified – Professional Cloud Architect
+- ✅ Google Cloud Certified – Professional Data Engineer
+- ✅ Google Cloud Certified – Professional Machine Learning Engineer
+- ✅ IBM – Terraform Practitioner Advanced
+- ✅ IBM – Terraform Technical Sales Intermediate
 
 ---
 
 ## 🤝 Let’s connect!
 
 Feel free to reach out if you want to:
-- Collaborate on cool DevOps/Cloud/AI projects
-- Discuss tech trends or career paths
+- Collaborate on Cloud / IaC / platform projects
+- Discuss Terraform, Vault, or DevOps practices
 - Just say hi!
 
-📧 holtkampricardo@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/ricardo-holtkamp)
 
 ---
 
-> _"Automate what you understand. Secure what you build. Scale what works."_  
+> _"Automate what you understand. Secure what you build. Scale what works."_
